@@ -1,0 +1,5 @@
+# ci/render.sh output
+/out/
+
+# Created by kicad-cli when it opens a KiCad 5 project
+*.kicad_prl
