@@ -1,0 +1,8 @@
+(sym_lib_table
+  (lib (name "BQ51050BRHLR")(type "Legacy")(uri "${KIPRJMOD}/Parts/BQ51050BRHLR/BQ51050BRHLR.lib")(options "")(descr ""))
+  (lib (name "BMP581")(type "Legacy")(uri "${KIPRJMOD}/Parts/BMP581/BMP581.lib")(options "")(descr ""))
+  (lib (name "ESP32-WROVER-I")(type "Legacy")(uri "${KIPRJMOD}/Parts/ESP32-WROVER-I/ESP32-WROVER-I.lib")(options "")(descr ""))
+  (lib (name "HMC5883L")(type "Legacy")(uri "${KIPRJMOD}/Parts/HMC5883L/HMC5883L.lib")(options "")(descr ""))
+  (lib (name "MAX17260SETD+T")(type "Legacy")(uri "${KIPRJMOD}/Parts/MAX17260SETD+T/MAX17260SETD+T.lib")(options "")(descr ""))
+  (lib (name "ISL9110IRTNZ")(type "Legacy")(uri "${KIPRJMOD}/Parts/ISL9110IRTNZ/ISL9110IRTNZ.lib")(options "")(descr ""))
+)

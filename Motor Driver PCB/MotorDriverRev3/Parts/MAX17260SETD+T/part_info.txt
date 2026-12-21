@@ -1,0 +1,9 @@
+Manufacturer=Analog Devices
+PartNumber=MAX17260SETD+T
+PartCategory=Integrated Circuit
+PackageCategory=Small Outline No-lead
+PinCount=15
+Version=1.1
+Released=2019-12-19 14:53:00
+Downloaded=2023-05-05 00:39:48
+3D=Y

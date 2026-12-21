@@ -1,0 +1,9 @@
+Manufacturer=Renesas Electronics
+PartNumber=ISL9110IRTNZ
+PartCategory=Integrated Circuit
+PackageCategory=Small Outline No-lead
+PinCount=13
+Version=3.1
+Released=2020-01-10 04:09:39
+Downloaded=2023-05-05 23:43:56
+3D=Y

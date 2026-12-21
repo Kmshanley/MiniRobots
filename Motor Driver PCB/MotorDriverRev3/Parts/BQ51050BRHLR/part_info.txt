@@ -1,0 +1,9 @@
+Manufacturer=Texas Instruments
+PartNumber=BQ51050BRHLR
+PartCategory=Integrated Circuit
+PackageCategory=Other
+PinCount=21
+Version=1.1
+Released=2018-08-29 11:27:03
+Downloaded=2023-04-14 00:49:42
+3D=Y

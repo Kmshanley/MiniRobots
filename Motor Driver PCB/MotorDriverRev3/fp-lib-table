@@ -1,0 +1,8 @@
+(fp_lib_table
+  (lib (name "BMP581")(type "KiCad")(uri "${KIPRJMOD}/Parts/BMP581")(options "")(descr ""))
+  (lib (name "BQ51050BRHLR")(type "KiCad")(uri "${KIPRJMOD}/Parts/BQ51050BRHLR")(options "")(descr ""))
+  (lib (name "ESP32-WROVER-I")(type "KiCad")(uri "${KIPRJMOD}/Parts/ESP32-WROVER-I")(options "")(descr ""))
+  (lib (name "HMC5883L")(type "KiCad")(uri "${KIPRJMOD}/Parts/HMC5883L")(options "")(descr ""))
+  (lib (name "MAX17260SETD+T")(type "KiCad")(uri "${KIPRJMOD}/Parts/MAX17260SETD+T")(options "")(descr ""))
+  (lib (name "ISL9110IRTNZ")(type "KiCad")(uri "${KIPRJMOD}/Parts/ISL9110IRTNZ")(options "")(descr ""))
+)

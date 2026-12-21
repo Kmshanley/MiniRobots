@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP BQ51050BRHLR
+D Qi (WPC) Compliant Highly Integrated Secondary-Side Direct Lithium Ion Charger.
+K
+F http://www.ti.com/lit/gpn/bq51050b
+$ENDCMP
+#
+#End Doc Library
