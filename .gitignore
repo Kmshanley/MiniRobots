@@ -3,3 +3,14 @@
 
 # Created by kicad-cli when it opens a KiCad 5 project
 *.kicad_prl
+
+# KiCad backups, caches and temp files
+*-backups/
+*-bak
+fp-*.tmp
+fp-info-cache
+_autosave-*
+\#auto_saved_files\#
+
+# SolidWorks lock files
+~$*
