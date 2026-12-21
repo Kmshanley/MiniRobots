@@ -15,10 +15,10 @@ void setup() {
 
 void loop() {
   if (millis() - changeInterval > 2000) {
-    M1.setPoint(spd);
+    M1.setPoint(spd * -1);
     M2.setPoint(spd);
     M3.setPoint(spd);
-    M4.setPoint(spd);
+    M4.setPoint(spd * -1);
     spd -= (spd * 2);
     changeInterval = millis();
   }
