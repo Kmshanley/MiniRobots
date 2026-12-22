@@ -1093,7 +1093,7 @@
       (net 24 "+3V3") (tstamp 3c5e5ea9-793d-46e3-86bc-5884c4490dc7))
     (pad "9" smd rect locked (at 0 0) (size 1 1.7) (layers "F.Cu" "F.Paste" "F.Mask")
       (net 1 "GND") (tstamp 98914cc3-56fe-40bb-820a-3d157225c145))
-    (model "C:\\Users\\Kieran Shanley\\Documents\\PCB libs\\SamacSys_Parts.3dshapes\\DRV8837CDSGR.stp"
+    (model "${KISYS3DMOD}/Package_SON.3dshapes/WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm.wrl"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -1147,7 +1147,7 @@
       (net 24 "+3V3") (tstamp 97fe2a5c-4eee-4c7a-9c43-47749b396494))
     (pad "9" smd rect locked (at 0 0 180) (size 1 1.7) (layers "F.Cu" "F.Paste" "F.Mask")
       (net 1 "GND") (tstamp 6bd115d6-07e0-45db-8f2e-3cbb0429104f))
-    (model "C:\\Users\\Kieran Shanley\\Documents\\PCB libs\\SamacSys_Parts.3dshapes\\DRV8837CDSGR.stp"
+    (model "${KISYS3DMOD}/Package_SON.3dshapes/WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm.wrl"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -1201,7 +1201,7 @@
       (net 24 "+3V3") (tstamp 60ff6322-62e2-4602-9bc0-7a0f0a5ecfbf))
     (pad "9" smd rect locked (at 0 0 180) (size 1 1.7) (layers "F.Cu" "F.Paste" "F.Mask")
       (net 1 "GND") (tstamp 4ba06b66-7669-4c70-b585-f5d4c9c33527))
-    (model "C:\\Users\\Kieran Shanley\\Documents\\PCB libs\\SamacSys_Parts.3dshapes\\DRV8837CDSGR.stp"
+    (model "${KISYS3DMOD}/Package_SON.3dshapes/WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm.wrl"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -1255,7 +1255,7 @@
       (net 24 "+3V3") (tstamp 70e4263f-d95a-4431-b3f3-cfc800c82056))
     (pad "9" smd rect locked (at 0 0) (size 1 1.7) (layers "F.Cu" "F.Paste" "F.Mask")
       (net 1 "GND") (tstamp 00e38d63-5436-49db-81f5-697421f168fc))
-    (model "C:\\Users\\Kieran Shanley\\Documents\\PCB libs\\SamacSys_Parts.3dshapes\\DRV8837CDSGR.stp"
+    (model "${KISYS3DMOD}/Package_SON.3dshapes/WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm.wrl"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -1315,7 +1315,7 @@
       (net 24 "+3V3") (tstamp 34d03349-6d78-4165-a683-2d8b76f2bae8))
     (pad "13" smd rect locked (at 0 0) (size 1.8 2.55) (layers "F.Cu" "F.Paste" "F.Mask")
       (net 1 "GND") (tstamp f8fc38ec-0b98-40bc-ae2f-e5cc29973bca))
-    (model "C:\\Users\\Kieran Shanley\\Documents\\PCB libs\\SamacSys_Parts.3dshapes\\ISL9110IRT7Z-T7A.stp"
+    (model "${KIPRJMOD}/../MotorDriverRev3/Parts/ISL9110IRTNZ/ISL9110IRTNZ.stp"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -1850,6 +1850,11 @@
     (pad "15" smd rect locked (at -0.25 -1.275) (size 0.26 0.45) (layers "F.Cu" "F.Paste" "F.Mask") (tstamp 7599133e-c681-4202-85d9-c20dac196c64))
     (pad "16" smd rect locked (at -0.75 -1.275) (size 0.26 0.45) (layers "F.Cu" "F.Paste" "F.Mask")
       (net 6 "SDA") (tstamp dde51ae5-b215-445e-92bb-4a12ec410531))
+    (model "${KISYS3DMOD}/Package_LGA.3dshapes/LGA-16_3x3mm_P0.5mm.wrl"
+      (offset (xyz 0 0 0))
+      (scale (xyz 1 1 1))
+      (rotate (xyz 0 0 0))
+    )
   )
 
   (footprint "Package_LGA:Bosch_LGA-8_2x2.5mm_P0.65mm_ClockwisePinNumbering" (layer "F.Cu")
@@ -2009,7 +2014,7 @@
       (net 3 "SCL") (tstamp 6c2e273e-743c-4f1e-a647-4171f8122550))
     (pad "24" smd roundrect locked (at -1.25 -1.95 180) (size 0.85 0.3) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
       (net 6 "SDA") (tstamp e857610b-4434-4144-b04e-43c1ebdc5ceb))
-    (model "${KISYS3DMOD}/Package_DFN_QFN.3dshapes/QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.6mm.wrl"
+    (model "${KISYS3DMOD}/Package_DFN_QFN.3dshapes/QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm.wrl"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -2162,7 +2167,7 @@
       (net 39 "Net-(IC5-Pad4)") (tstamp d1262c4d-2245-4c4f-8f35-7bb32cd9e21e))
     (pad "2" smd rect locked (at 1.1 0 90) (size 0.8 2.7) (layers "F.Cu" "F.Paste" "F.Mask")
       (net 40 "Net-(IC5-Pad2)") (tstamp 0147f16a-c952-4891-8f53-a9fb8cddeb8d))
-    (model "C:\\Users\\Kieran Shanley\\Documents\\PCB libs\\SamacSys_Parts.3dshapes\\LQH3NPN2R2MMEL.stp"
+    (model "${KISYS3DMOD}/Inductor_SMD.3dshapes/L_Changjiang_FNR3015S.wrl"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))

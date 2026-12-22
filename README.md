@@ -77,9 +77,8 @@ pushes to `main` that touch the boards, and uploads the images as a workflow
 artifact. A push to `main` also replaces the `renders` branch with the new
 images, which the READMEs show; generated files stay out of `main`'s history.
 
-Some footprints point at 3D models that are not in the repo, so the script swaps
-in similar models for the renders. The HMC5883L and Rev0's
-MIC5216 regulators have no model and show as bare pads.
+3D models come from the KiCad library or a board's `Parts/`, so a new part needs
+its model in one of those to show up. A few parts use the nearest stock package.
 
 To render locally with Nix (optionally naming board directories):
 

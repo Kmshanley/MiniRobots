@@ -5514,7 +5514,7 @@
 			(pintype "passive")
 			(uuid "8be8d604-5f9c-4c81-a719-cae6d25dfadc")
 		)
-		(model "C:\\Users\\Kieran Shanley\\Documents\\PCB libs\\SamacSys_Parts.3dshapes\\DRV8837CDSGR.stp"
+		(model "${KISYS3DMOD}/Package_SON.3dshapes/WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5847,7 +5847,7 @@
 			(pintype "passive")
 			(uuid "edaf969f-353e-44bd-9eea-e5dbfe1f2308")
 		)
-		(model "C:\\Users\\Kieran Shanley\\Documents\\PCB libs\\SamacSys_Parts.3dshapes\\DRV8837CDSGR.stp"
+		(model "${KISYS3DMOD}/Package_SON.3dshapes/WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6182,7 +6182,7 @@
 			(pintype "passive")
 			(uuid "c07f31d1-5851-4da0-825b-981376d48944")
 		)
-		(model "C:\\Users\\Kieran Shanley\\Documents\\PCB libs\\SamacSys_Parts.3dshapes\\DRV8837CDSGR.stp"
+		(model "${KISYS3DMOD}/Package_SON.3dshapes/WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6517,7 +6517,7 @@
 			(pintype "passive")
 			(uuid "61f4c60b-bf77-42f5-84b4-fda320eaf3e7")
 		)
-		(model "C:\\Users\\Kieran Shanley\\Documents\\PCB libs\\SamacSys_Parts.3dshapes\\DRV8837CDSGR.stp"
+		(model "${KISYS3DMOD}/Package_SON.3dshapes/WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9781,6 +9781,11 @@
 			(pintype "bidirectional")
 			(uuid "4b538ba0-8484-4041-a896-1e2e6185831e")
 		)
+		(model "${KISYS3DMOD}/Package_LGA.3dshapes/LGA-16_3x3mm_P0.5mm.wrl"
+		  (offset (xyz 0 0 0))
+		  (scale (xyz 1 1 1))
+		  (rotate (xyz 0 0 0))
+		)
 	)
 	(footprint "BMP581:BMP581"
 		(layer "F.Cu")
@@ -10141,7 +10146,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 0 0)
 			)
 		)
 	)
@@ -10775,7 +10780,7 @@
 			(pintype "bidirectional")
 			(uuid "fca4ec6e-796a-45e7-89d9-55d88a463990")
 		)
-		(model "${KISYS3DMOD}/Package_DFN_QFN.3dshapes/QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.6mm.wrl"
+		(model "${KISYS3DMOD}/Package_DFN_QFN.3dshapes/QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11545,7 +11550,7 @@
 			(pintype "input")
 			(uuid "e9e4fd16-8f8b-4fe2-80d0-307d4503be2e")
 		)
-		(model "C:\\Users\\Kieran Shanley\\Documents\\PCB libs\\SamacSys_Parts.3dshapes\\LQH3NPN2R2MMEL.stp"
+		(model "${KISYS3DMOD}/Inductor_SMD.3dshapes/L_Changjiang_FNR3015S.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
